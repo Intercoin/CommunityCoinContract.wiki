@@ -10,6 +10,7 @@ address => Minimums[]
 address => balance
 address => unstakeable
 
+
 And scalar variables:
 totalRedeemable
 totalUnstakeable
