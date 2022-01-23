@@ -36,7 +36,7 @@ Recipient just has balance of wallet tokens increased. That’s it !
 When redeem:
 
 A = totalRedeemable across all pools
-B = totalSupply - A
+B = totalSupply - A - totalUnstakeable
 C = A / (A + B * discount)
 
 The discount is a fraction between 0 and 1 (in logical space), it determines by how much minting from factory will reduce price of tokens. If it is 1, then all tokens can always be redeemed. But if it is less than 1, then someone redeeming may have to wait until totalRedeemable increass (because all redeemable LP tokens have been taken) and in the meantime the walletTokens will have to recirculate.
