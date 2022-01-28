@@ -10,7 +10,7 @@ Keep in mind several things
 - Uniswap pair can be common for any StakingContracts from any StakingFactories, but user can redeem only from that factory where he have wallet tokens
 - stake tokens can do via ETH, via paying token, via reversed tokens and finally directly Uniswap LP that can be obtained via redeem function
 - StakingFactory can manage only that StakingContract that it produced. the same is about StakingContract. it can be call issueWalletTokens only to Factory that created it
-- all erc77 tokens present on diagram
+- all erc777 tokens present on diagram
 
 |**token name**|**produced by**|**holders**|
 |-|-|-|
