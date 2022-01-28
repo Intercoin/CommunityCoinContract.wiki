@@ -1,7 +1,7 @@
 # Sequence
 Here sequence diagram that represent what happens under hood in contracts
 
-![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.hierarchy.png)
+![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.sequence.png)
 
 # Example with several factories
 
@@ -17,4 +17,4 @@ Keep in mind several things
 |Wallet Tokens(WT)|StakingFactory|users|
 |Uniswap LP tokens|UniswapPair|users, StakingContract|
 
-![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.sequence.png)
+![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.hierarchy.png)
