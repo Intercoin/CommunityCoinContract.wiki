@@ -1,16 +1,12 @@
-# Sequence
-Here sequence diagram that represent what happens under hood in contracts
-
-![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.sequence.png)
-
 # Example with several factories
 
-Diagram represent a case with several factories. Each of them can produce own CommunityStakingPools.
-Keep in mind several things
-- Uniswap pair can be common for any CommunityCoins from any CommunityCoinFactories, but user can redeem only from that factory where he have community coins
-- stake tokens can do via ETH, via paying token, via reversed tokens and finally directly Uniswap LP that can be obtained via redeem function
-- CommunityCoinFactory can manage only that CommunityCoin that it produced. the same is about CommunityCoin. it can call issueWalletTokens only to factory that created it
-- all erc777 tokens present on diagram
+Diagram represents a case involving several factories, each capable of producing its own CommunityStakingPools. Please consider the following points:
+- The Uniswap pair can be shared among any CommunityCoins from any CommunityCoinFactories. However, a user can only redeem from the factory where they possess community coins.
+- Staking tokens can occur in several ways:
+- - by calling `stake`. Transfer staking tokens 1 into 1
+- - by calling `buyAndStake`. Utilize a third paying token.
+- - by calling `buyInPresaleAndStake`. Should send ETH to the presale contract.
+- A CommunityCoinFactory can only manage the CommunityCoin it produced. Similarly, a CommunityCoin can only call issueWalletTokens to the factory that created it.
 
 |**token name**|**produced by**|**holders**|
 |-|-|-|
