@@ -14,3 +14,7 @@ Diagram represents a case involving several factories, each capable of producing
 |Uniswap LP tokens|UniswapPair|users, CommunityCoin|
 
 ![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.hierarchy.png)
+
+# Example of accruing fees
+
+![alt text](https://github.com/Intercoin/StakingContract/blob/assets/images/diagram.bonuses.png)
